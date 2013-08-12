@@ -1,6 +1,7 @@
 These are the classes of CasparCGNetConnector:
 
 * CasparCGConnection
+* CasparCGResponse
 * CasparCGCommandFactory
 * CasparCGUtil
 * CasparCGMedia
@@ -18,3 +19,4 @@ These are the classes of CasparCGNetConnector:
       * StopCommand
       * PauseCommand
       * ClearCommand
+      * ...
