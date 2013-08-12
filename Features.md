@@ -1,6 +1,3 @@
-Features
---------
-
 This connector framework was written for [CasparsPlayoutClient][3] and offers the follwing features:  
   * easy connection
   * duplex communication with the [CasparCG Server][1]
