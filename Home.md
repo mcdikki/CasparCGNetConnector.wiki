@@ -112,4 +112,6 @@ showBase64Image(media.getBase64Thumb());
 
 PlayCommand cmd = new PlayCommand(media);
 cmd.execute(con);
-```
+```  
+
+A complete list of the classes and their hierarchy can be found here: [CasparCGNetConnector Class overview](https://github.com/mcdikki/CasparCGNetConnector/wiki/Class-Overview)
