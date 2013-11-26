@@ -2,21 +2,74 @@ These are the classes of CasparCGNetConnector:
 
 * CasparCGConnection
 * CasparCGResponse
-* CasparCGCommandFactory
 * CasparCGUtil
-* CasparCGMedia
+* CasparCGMediaFactory
+* AbstractCasparCGMedia
    * CasparCGMovie
    * CasparCGAudio
    * CasparCGStill
    * CasparCGTemplate
    * CasparCGColor
 * CasparCGTransition
+* CasparCGCommandFactory
 * ICommand
    * AbstractCommand
-      * PlayCommand
-      * LoadCommand
-      * LoadbgCommand
-      * StopCommand
-      * PauseCommand
+      * AddCommand
+      * ByeCommand
+      * CallCommand
       * ClearCommand
-      * ...
+      * KillCommand
+      * LoadbgCommand
+      * LoadCommand
+      * PauseCommand
+      * PlayCommand
+      * PrintCommand
+      * RenoveCommand
+      * RestartCommand
+      * RouteCommand
+      * SetCommand
+      * StopCommand
+      * SwapCommand
+      * CgAddCommand
+      * CgClearCommand
+      * CgInvokeCommand
+      * CgNextCommand
+      * CgPlayCommand
+      * CgRenmoveCommand
+      * CgStopCommand
+      * CgUpdateCommand
+      * DataListCommand
+      * DataRemoveCommand
+      * DataRetrieveCommand
+      * DataStoreCommand
+      * ChannelGridCommand
+      * MixerBlendCommand
+      * MixerBrightnessCommand
+      * MixerChromaCommand
+      * MixerClearCommand
+      * MixerClipCommand
+      * MixerContrastCommand
+      * MixerFillCommand
+      * MixerKeyerCommand
+      * MixerLevelsCommand
+      * MixerMastervolumeCommand
+      * MixerOpacityCommand
+      * MixerSaturationCommand
+      * MixerStraightAlphaCommand
+      * MixerVolumeCommand
+      * CinfCommand
+      * ClsCommand
+      * InfoCommand
+      * InfoConfigCommand
+      * InfoPathCommand
+      * InfoServerCommand
+      * InfoSystemCommand
+      * InfoTemplateCommand
+      * TlsCommand
+      * VersionFlashCommand
+      * VersionServerCommand
+      * VersionTemplatehostCommand
+      * ThumbnailGenerateAllCommand
+      * ThumbnailGenerateCommand
+      * ThumbnailListCommand
+      * ThumbnailRetrieveCommand
