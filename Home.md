@@ -3,10 +3,9 @@ Welcome to the CasparCGNetConnector wiki!
 This wiki will hold the development documentation for CasparCGNetConnector.
 
 
-CasparCGNetConnector is a library for DOTNET projects connection CasparCG and your cilent.  
+CasparCGNetConnector is a library for NET projects doing all the work of connection CasparCG and your cilent.  
 
-Overview:
----------
+###Overview:
 
 The library is a object oriented connector to the CasparCG Server using a ACMP2 to object mapping.
 The main objects are:
@@ -104,7 +103,7 @@ C#:
 CasparCGMovie media = new CasparCGMovie("amb");
 media.fillMediaInfo(con);
 Console.WriteLine("All media infos we got from the server:");
-foreach String info in media.getInfos.Keys {
+foreach (String info in media.getInfos.Keys) {
   Console.WriteLine("\t" & info & ": " & media.getInfo(info));
 }
 
