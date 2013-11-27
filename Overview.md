@@ -25,12 +25,12 @@ VB:
 ```
 Dim response as CasparCGResponse
 response = con.sendCommand("play 1-1 amb")
-if response.isOK() then
+If response.isOK() then
   Console.WriteLine("Responded Data: " + response.getData())
   Console.WriteLine("Responded XML Data: " + response.getXMLData())
-else if response.isERR() then
+ElseIf response.isERR() then
   Console.WriteLine("Error executing command " + response.getComnmand() + ": " + response.getServerMessage())
-end if
+End If
 ```
 C#:
 ```
