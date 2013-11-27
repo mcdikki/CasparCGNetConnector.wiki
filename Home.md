@@ -95,7 +95,7 @@ Next
 media.fillThumbnail(con)
 showBase64Image(media.getBase64Thumb())
 
-Dim cmd as new PlayCommand(media)
+Dim cmd as new PlayCommand(1,1,media)
 cmd.execute(con)
 ```
 C#:
@@ -110,7 +110,7 @@ foreach (String info in media.getInfos.Keys) {
 media.fillThumbnail(con);
 showBase64Image(media.getBase64Thumb());
 
-PlayCommand cmd = new PlayCommand(media);
+PlayCommand cmd = new PlayCommand(1,1,media);
 cmd.execute(con);
 ```  
 
