@@ -8,5 +8,8 @@ This connector framework was written for [CasparsPlayoutClient][3] and offers th
   * ready to use media objects for OO usage
   * plaintext command sending
 
+***
+[[Go home|home]]
+
 [1]: https://github.com/CasparCG/Server "CasparCG Server"
 [3]: https://github.com/mcdikki/CasparsPlayoutClient "CasparsPlayoutClient"
