@@ -6,6 +6,7 @@ This wiki will hold the development documentation for CasparCGNetConnector.
 CasparCGNetConnector is a library for NET projects doing all the work of connection CasparCG and your cilent.  
 
 ###Table of contents:
+* [[Features]]
+* [[Dependencies]]
 * [[Overview]]
 * [[Classes|Class Overview]]
-* [[Features]]
