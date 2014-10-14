@@ -10,6 +10,14 @@ Dim WithEvents con as new CasparCGConnection("server.address", 5250)
 addHandler(con.disconnected, AddressOf onDisconnect)
 addHandler(con.connected, AddressOf onConnect)
 con.connect()
+
+Sub onDisconnect(sender as Object)
+...
+End Sub
+
+Sub onConnect(sender as Object)
+...
+End Sub
 ```
 C#:
 ```
@@ -17,6 +25,14 @@ CasparCGConnection con = new CasparCGConnection("server.address", 5250);
 con.connected += new CasparCGConnection.connectedEventHandler(onConnect);
 con.disconnected += new CasparCGConnection.disconnectedEventHandler(onDisconnect);
 con.connect();
+
+void onDisconnect(ref object sender) {
+...
+}
+
+void onConnect(ref object sender) {
+...
+}
 ```
 
 **CasparCGResponse:**  
