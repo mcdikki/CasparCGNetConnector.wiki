@@ -1,10 +1,12 @@
 These are the classes of CasparCGNetConnector:
 
-* CasparCGConnection
+* ICasparCGConnection
+   * CasparCGConnection
 * CasparCGResponse
 * CasparCGUtil
 * CasparCGMediaFactory
-* AbstractCasparCGMedia
+* ICasparCGMedia
+   * AbstractCasparCGMedia
    * CasparCGMovie
    * CasparCGAudio
    * CasparCGStill
@@ -12,67 +14,74 @@ These are the classes of CasparCGNetConnector:
    * CasparCGColor
 * CasparCGTransition
 * CasparCGCommandFactory
-* ICommand
-   * AbstractCommand
-      * AddCommand
-      * ByeCommand
-      * CallCommand
-      * ClearCommand
-      * KillCommand
-      * LoadbgCommand
-      * LoadCommand
-      * PauseCommand
-      * PlayCommand
-      * PrintCommand
-      * RenoveCommand
-      * RestartCommand
-      * RouteCommand
-      * SetCommand
-      * StopCommand
-      * SwapCommand
-      * CgAddCommand
-      * CgClearCommand
-      * CgInvokeCommand
-      * CgNextCommand
-      * CgPlayCommand
-      * CgRenmoveCommand
-      * CgStopCommand
-      * CgUpdateCommand
-      * DataListCommand
-      * DataRemoveCommand
-      * DataRetrieveCommand
-      * DataStoreCommand
-      * ChannelGridCommand
-      * MixerBlendCommand
-      * MixerBrightnessCommand
-      * MixerChromaCommand
-      * MixerClearCommand
-      * MixerClipCommand
-      * MixerContrastCommand
-      * MixerFillCommand
-      * MixerKeyerCommand
-      * MixerLevelsCommand
-      * MixerMastervolumeCommand
-      * MixerOpacityCommand
-      * MixerSaturationCommand
-      * MixerStraightAlphaCommand
-      * MixerVolumeCommand
-      * CinfCommand
-      * ClsCommand
-      * InfoCommand
-      * InfoConfigCommand
-      * InfoPathCommand
-      * InfoServerCommand
-      * InfoSystemCommand
-      * InfoTemplateCommand
-      * TlsCommand
-      * VersionFlashCommand
-      * VersionServerCommand
-      * VersionTemplatehostCommand
-      * ThumbnailGenerateAllCommand
-      * ThumbnailGenerateCommand
-      * ThumbnailListCommand
-      * ThumbnailRetrieveCommand
+* AbstractCommand
+   * AddCommand
+   * ByeCommand
+   * CallCommand
+   * ClearCommand
+   * KillCommand
+   * LoadbgCommand
+   * LoadCommand
+   * PauseCommand
+   * PlayCommand
+   * PrintCommand
+   * RenoveCommand
+   * RestartCommand
+   * ResumeCommand
+   * RouteCommand
+   * SetCommand
+   * StopCommand
+   * SwapCommand
+   * CgAddCommand
+   * CgClearCommand
+   * CgInvokeCommand
+   * CgNextCommand
+   * CgPlayCommand
+   * CgRenmoveCommand
+   * CgStopCommand
+   * CgUpdateCommand
+   * DataListCommand
+   * DataRemoveCommand
+   * DataRetrieveCommand
+   * DataStoreCommand
+   * ChannelGridCommand
+   * MixerAnchorCommand
+   * MixerBlendCommand
+   * MixerBrightnessCommand
+   * MixerChromaCommand
+   * MixerClearCommand
+   * MixerClipCommand
+   * MixerCropCommand
+   * MixerContrastCommand
+   * MixerFillCommand
+   * MixerGridCommand
+   * MixerKeyerCommand
+   * MixerLevelsCommand
+   * MixerMastervolumeCommand
+   * MixerOpacityCommand
+   * MixerPerspectiveCommand
+   * MixerRotationCOmmand
+   * MixerSaturationCommand
+   * MixerStraightAlphaCommand
+   * MixerVolumeCommand
+   * CinfCommand
+   * ClsCommand
+   * InfoCommand
+   * InfoConfigCommand
+   * InfoPathCommand
+   * InfoServerCommand
+   * InfoSystemCommand
+   * InfoTemplateCommand
+   * InfoQueuesCommand
+   * InfoThreadsCommand
+   * TlsCommand
+   * VersionFlashCommand
+   * VersionServerCommand
+   * VersionTemplatehostCommand
+   * ThumbnailGenerateAllCommand
+   * ThumbnailGenerateCommand
+   * ThumbnailListCommand
+   * ThumbnailRetrieveCommand
 
 ***
 [[Go home|home]]
